@@ -44,8 +44,23 @@ Minha agência de criação de sites para lojas e negócios locais.
 
 ---
 
+## 🧪 Projetos menores (código aberto)
+
+Coisas que fiz pra estudar e deixar registrado — cada um com README, testes e licença MIT:
+
+| Projeto | Linguagem | O que é |
+|---|---|---|
+| [tabela-periodica-python](https://github.com/waissow/tabela-periodica-python) | Python | Busca elemento e calcula massa molar de fórmula — química + programação |
+| [calculadora-python](https://github.com/waissow/calculadora-python) | Python | Calculadora de terminal com parser próprio, sem `eval` |
+| [calculadora-cpp](https://github.com/waissow/calculadora-cpp) | C++ | O mesmo parser em C++17, com Makefile e testes |
+| [calculadora-web](https://github.com/waissow/calculadora-web) | HTML · CSS · JS | Calculadora no navegador, teclado, histórico e tema escuro |
+| [conversor-php](https://github.com/waissow/conversor-php) | PHP | Temperatura, distância e moeda — terminal e web no mesmo arquivo |
+
+---
+
 ## 🛠️ Stack
 
+**Linguagens:** Python · C++ · PHP · JavaScript · HTML · CSS · SQL
 **Backend:** PHP · MySQL · APIs REST · OAuth (Google/Facebook) · Asaas (Pix, boleto e cartão)
 **Frontend:** HTML · CSS · JavaScript · GSAP · PWA · design mobile-first
 **Infra & qualidade:** SEO técnico · sitemap e dados estruturados · analytics · segurança (CSRF, rate limit, LGPD) · performance (WebP, lazy loading, cache)
