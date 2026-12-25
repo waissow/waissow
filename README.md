@@ -1,0 +1,72 @@
+# Olá, eu sou o Walysson Lima 👋
+
+**Engenharia de IA & Química** · Fortaleza/CE · Construindo produtos web para negócios locais
+
+Eu transformo ideias em sistemas que funcionam de verdade: site, painel, agendamento, CRM e automação — do primeiro clique do cliente até a gestão do dono da loja.
+
+---
+
+## 🚀 Projeto em destaque — Ágile
+
+Sistema de **agendamento + CRM para lojas de carros e motos**. O cliente vê o veículo no Instagram, abre o link da loja e agenda a visita ou o test ride direto com um vendedor, num horário livre — sem lotar a loja e com o vendedor já preparado.
+
+- 🌐 **No ar:** [nexcrm.cloud](https://nexcrm.cloud)
+- 📖 **Apresentação completa:** [github.com/waissow/agile](https://github.com/waissow/agile)
+- 📸 **Instagram:** [@lucrecomagile.oficial](https://www.instagram.com/lucrecomagile.oficial/)
+- 🎁 **Modelo:** 7 dias grátis, sem cartão — depois R$ 159/mês, sem fidelidade
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/waissow/agile/main/prints/01-home.jpg" alt="Ágile — página inicial" width="32%">
+  <img src="https://raw.githubusercontent.com/waissow/agile/main/prints/07-dashboard.jpg" alt="Ágile — dashboard da loja" width="32%">
+  <img src="https://raw.githubusercontent.com/waissow/agile/main/prints/08-crm.jpg" alt="Ágile — CRM profissional" width="32%">
+</p>
+<p align="center"><em>Home, dashboard e CRM do Ágile, sistema no ar.</em></p>
+
+**O que tem dentro:**
+
+- Vitrine white-label de cada loja, com catálogo, vendedores e WhatsApp
+- Agendamento por vendedor, dia e horário livre, com confirmação no WhatsApp
+- Avaliação de veículo na troca e leads organizados
+- Painel CRM: agenda, clientes, produtos/estoque e métricas
+- Login com Google/Facebook e assinatura online via Asaas
+- Encurtador próprio de links, SEO completo e analytics interno
+
+> O repositório público é a vitrine do projeto; o código-fonte completo é privado.
+
+---
+
+## 🌐 Web Wild
+
+Minha agência de criação de sites para lojas e negócios locais.
+
+- 📸 **Instagram:** [@webwild.com.br](https://www.instagram.com/webwild.com.br/)
+- Sites rápidos, bonitos no celular e pensados para vender — não só para existir
+
+---
+
+## 🛠️ Stack
+
+**Backend:** PHP · MySQL · APIs REST · OAuth (Google/Facebook) · Asaas (Pix, boleto e cartão)
+**Frontend:** HTML · CSS · JavaScript · GSAP · PWA · design mobile-first
+**Infra & qualidade:** SEO técnico · sitemap e dados estruturados · analytics · segurança (CSRF, rate limit, LGPD) · performance (WebP, lazy loading, cache)
+
+---
+
+## 🔭 O que estou construindo agora
+
+- Levar o **Ágile** às primeiras lojas parceiras e evoluir o produto com feedback real
+- Endurecer a infraestrutura: CDN, backups, monitoramento e, no tempo certo, VPS
+- Estudar e aplicar **IA** em produtos práticos para pequenos negócios
+- Novos projetos web pela **Web Wild**
+
+---
+
+## 📫 Contato
+
+- ✉️ **E-mail:** [dantoswallysson@gmail.com](mailto:dantoswallysson@gmail.com)
+- 📸 **Instagram pessoal:** [@waissow_](https://www.instagram.com/waissow_/)
+- 💼 **Projetos:** [nexcrm.cloud](https://nexcrm.cloud) · [@webwild.com.br](https://www.instagram.com/webwild.com.br/)
+
+---
+
+<p align="center"><em>Construindo em público, um sistema de cada vez.</em></p>
