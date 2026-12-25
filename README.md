@@ -35,6 +35,18 @@ Sistema de **agendamento + CRM para lojas de carros e motos**. O cliente vê o v
 
 ---
 
+## 🧪 Top química
+
+Minha outra área: Engenharia de IA **& Química**. Esses são os projetos onde as duas se encontram — código aberto, com testes e README explicado:
+
+| Projeto | Linguagem | O que é |
+|---|---|---|
+| [balanceador-quimico-python](https://github.com/waissow/balanceador-quimico-python) | Python | Balanceia equação química com frações exatas e conferência átomo por átomo |
+| [laboratorio-virtual-web](https://github.com/waissow/laboratorio-virtual-web) | HTML · CSS · JS | Béquer no navegador: mistura ácido, base e água e vê o pH mudar, com a conta aberta |
+| [tabela-periodica-python](https://github.com/waissow/tabela-periodica-python) | Python | Busca elemento e calcula massa molar de fórmula direto no terminal |
+
+---
+
 ## 🌐 Web Wild
 
 Minha agência de criação de sites para lojas e negócios locais.
@@ -44,13 +56,12 @@ Minha agência de criação de sites para lojas e negócios locais.
 
 ---
 
-## 🧪 Projetos menores (código aberto)
+## 💻 Projetos menores (código aberto)
 
 Coisas que fiz pra estudar e deixar registrado — cada um com README, testes e licença MIT:
 
 | Projeto | Linguagem | O que é |
 |---|---|---|
-| [tabela-periodica-python](https://github.com/waissow/tabela-periodica-python) | Python | Busca elemento e calcula massa molar de fórmula — química + programação |
 | [calculadora-python](https://github.com/waissow/calculadora-python) | Python | Calculadora de terminal com parser próprio, sem `eval` |
 | [calculadora-cpp](https://github.com/waissow/calculadora-cpp) | C++ | O mesmo parser em C++17, com Makefile e testes |
 | [calculadora-web](https://github.com/waissow/calculadora-web) | HTML · CSS · JS | Calculadora no navegador, teclado, histórico e tema escuro |
