@@ -1,26 +1,32 @@
 # Olá, eu sou o Walysson Lima 👋
 
-**Engenharia de IA & Química** · Caxias/MA · Construindo produtos web para negócios locais
+**Engenharia de IA & Química** · Caxias/MA · Criador da Web Wild (webwild.com.br) e da Ágile by Web Wild — produtos web para negócios locais
 
 Eu transformo ideias em sistemas que funcionam de verdade: site, painel, agendamento, CRM e automação — do primeiro clique do cliente até a gestão do dono da loja.
 
 ---
 
-## 🚀 Projeto em destaque — Ágile
+## 🌐 Web Wild — minha agência  
+
+**[webwild.com.br](https://webwild.com.br)** · Sites e sistemas para negócios locais em Caxias/MA. É a casa da **Ágile by Web Wild**, meu produto de agendamento + CRM. Instagram: [@webwild.com.br](https://www.instagram.com/webwild.com.br/) 
+
+---  
+
+## 🚀 Projeto em destaque — Ágile by Web Wild
 
 Sistema de **agendamento + CRM para lojas de carros e motos**. O cliente vê o veículo no Instagram, abre o link da loja e agenda a visita ou o test ride direto com um vendedor, num horário livre — sem lotar a loja e com o vendedor já preparado.
 
 - 🌐 **No ar:** [nexcrm.cloud](https://nexcrm.cloud)
 - 📖 **Apresentação completa:** [github.com/waissow/agile](https://github.com/waissow/agile)
-- 📸 **Instagram:** [@lucrecomagile.oficial](https://www.instagram.com/lucrecomagile.oficial/)
+- 📸 **Instagram:** [@webwild.com.br](https://www.instagram.com/webwild.com.br/)
 - 🎁 **Modelo:** 7 dias grátis, sem cartão — depois R$ 159/mês, sem fidelidade
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/waissow/agile/main/prints/01-home.jpg" alt="Ágile — página inicial" width="32%">
-  <img src="https://raw.githubusercontent.com/waissow/agile/main/prints/07-dashboard.jpg" alt="Ágile — dashboard da loja" width="32%">
-  <img src="https://raw.githubusercontent.com/waissow/agile/main/prints/08-crm.jpg" alt="Ágile — CRM profissional" width="32%">
+  <img src="https://raw.githubusercontent.com/waissow/agile/main/prints/01-home.jpg" alt="Ágile by Web Wild — página inicial" width="32%">
+  <img src="https://raw.githubusercontent.com/waissow/agile/main/prints/07-dashboard.jpg" alt="Ágile by Web Wild — dashboard da loja" width="32%">
+  <img src="https://raw.githubusercontent.com/waissow/agile/main/prints/08-crm.jpg" alt="Ágile by Web Wild — CRM profissional" width="32%">
 </p>
-<p align="center"><em>Home, dashboard e CRM do Ágile, sistema no ar.</em></p>
+<p align="center"><em>Home, dashboard e CRM da Ágile by Web Wild, sistema no ar.</em></p>
 
 **O que tem dentro:**
 
@@ -80,7 +86,7 @@ Coisas que fiz pra estudar e deixar registrado — cada um com README, testes e 
 
 ## 🔭 O que estou construindo agora
 
-- Levar o **Ágile** às primeiras lojas parceiras e evoluir o produto com feedback real
+- Levar o **Ágile by Web Wild** às primeiras lojas parceiras e evoluir o produto com feedback real
 - Endurecer a infraestrutura: CDN, backups, monitoramento e, no tempo certo, VPS
 - Estudar e aplicar **IA** em produtos práticos para pequenos negócios
 - Novos projetos web pela **Web Wild**
