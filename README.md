@@ -1,6 +1,6 @@
 # Olá, eu sou o Walysson Lima 👋
 
-**Engenharia de IA & Química** · Fortaleza/CE · Construindo produtos web para negócios locais
+**Engenharia de IA & Química** · Caxias/MA · Construindo produtos web para negócios locais
 
 Eu transformo ideias em sistemas que funcionam de verdade: site, painel, agendamento, CRM e automação — do primeiro clique do cliente até a gestão do dono da loja.
 
