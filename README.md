@@ -102,3 +102,20 @@ Coisas que fiz pra estudar e deixar registrado — cada um com README, testes e 
 ---
 
 <p align="center"><em>Construindo em público, um sistema de cada vez.</em></p>
+
+
+---
+
+## 🧠 A união: Web Wild + Ágile + W3D
+
+Três produtos, uma assinatura — construídos por mim, em Caxias/MA:
+
+| Produto | Papel | Onde vive |
+|---|---|---|
+| **Web Wild** | **Cria** — sites e sistemas para negócios locais | [webwild.com.br](https://webwild.com.br) · [github.com/waissow/webwild](https://github.com/waissow/webwild) |
+| **Ágile by Web Wild** | **Opera** — agendamento + CRM para lojas de veículos | [nexcrm.cloud](https://nexcrm.cloud) · [github.com/waissow/agile](https://github.com/waissow/agile) |
+| **W3D by Web Wild** | **Pensa junto** — minha IA própria, em beta (produto final) | [github.com/waissow/w3d](https://github.com/waissow/w3d) |
+
+A **W3D** é a inteligência própria da Web Wild: modos para negócio, vendas da Ágile, estudo de Química, criação e código — com personalidade, regras e experiência desenhadas por mim. O código-fonte é privado; a vitrine pública está no repositório acima.
+
+**Web Wild cria. Ágile opera. W3D pensa junto.**
