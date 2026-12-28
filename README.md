@@ -20,6 +20,6 @@ Construo sites que colocam a loja no mapa, o sistema que organiza a agenda dela 
 
 ## Identidade
 
-Preto quadriculado, lava amarelo, Inter delicada, logo W. Ágile no mesmo sistema, em azul. Simples é elegante — nada com cara de IA.
+Preto quadriculado, lava amarelo, Inter delicada, logo W. Ágile no mesmo sistema, em azul. Simples é elegante, do jeito que eu gosto.
 
 <sub>Engenharia de IA & Química · Caxias/MA · atende todo o Brasil</sub>
