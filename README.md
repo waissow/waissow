@@ -6,10 +6,10 @@
 
 Eu construo sites que colocam a loja no mapa, o sistema que organiza a agenda dela e a IA que pensa o próximo site comigo. Eu fiz o site inteiro da Web Wild em React — home, hero fluido, roda de projetos, Ambiente Dev e página da MCP — e eu deixo o PHP só como casca e sistema.
 
-[![Web Wild](https://img.shields.io/badge/Web_Wild-webwild.com.br-ff9500?style=for-the-badge&labelColor=050505)](https://webwild.com.br)
-[![Ágile](https://img.shields.io/badge/Ágile-nexcrm.cloud-0a6bff?style=for-the-badge&labelColor=071228)](https://nexcrm.cloud)
-[![W3D](https://img.shields.io/badge/W3D_3.4_Swayable-testar-ffb300?style=for-the-badge&labelColor=050505)](https://webwild.com.br/w3d)
-[![MCP](https://img.shields.io/badge/MCP-mcp.webwild.com.br-ffb300?style=for-the-badge&labelColor=050505)](https://webwild.com.br/mcp)
+[![Web Wild](https://img.shields.io/badge/Web_Wild-webwild.com.br-7c3aed?style=for-the-badge&labelColor=0d0d13)](https://webwild.com.br)
+[![Ágile](https://img.shields.io/badge/Ágile-nexcrm.cloud-7c3aed?style=for-the-badge&labelColor=0d0d13)](https://nexcrm.cloud)
+[![W3D](https://img.shields.io/badge/W3D_3.4_Swayable-testar-a855f7?style=for-the-badge&labelColor=0d0d13)](https://webwild.com.br/w3d)
+[![MCP](https://img.shields.io/badge/MCP-mcp.webwild.com.br-a855f7?style=for-the-badge&labelColor=0d0d13)](https://webwild.com.br/mcp)
 
 ## O que eu construí
 
