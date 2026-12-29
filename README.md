@@ -22,6 +22,6 @@ Eu construo sites que colocam a loja no mapa, o sistema que organiza a agenda de
 
 ## Identidade
 
-Preto, fluido roxo e rosa, Montserrat Thin nos títulos, logo W. Ágile no mesmo sistema, na mesma identidade lava + roxo. Simples é elegante, do jeito que eu gosto.
+Preto, fluido roxo e rosa, Montserrat Thin nos títulos, a logo real do Instagram. Ágile no mesmo sistema, na mesma identidade lava + roxo. Simples é elegante, do jeito que eu gosto.
 
 <sub>Engenharia de IA & Química · Caxias/MA · eu atendo todo o Brasil</sub>
