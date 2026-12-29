@@ -1,4 +1,4 @@
-<p align="center"><img src="banner-perfil.jpg" alt="Walysson — Web Wild + Ágile + W3D" width="100%"></p>
+<p align="center"><img src="banner-perfil.png" alt="Walysson — Web Wild + Ágile + W3D" width="100%"></p>
 
 # Walysson · Caxias/MA
 
