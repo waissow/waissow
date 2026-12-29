@@ -4,22 +4,24 @@
 
 **Web Wild cria. Ágile opera. W3D pensa junto.**
 
-Construo sites que colocam a loja no mapa, o sistema que organiza a agenda dela e a IA que pensa o próximo site com o lojista.
+Eu construo sites que colocam a loja no mapa, o sistema que organiza a agenda dela e a IA que pensa o próximo site comigo. Eu fiz o site inteiro da Web Wild em React — home, hero fluido, roda de projetos, Ambiente Dev e página da MCP — e eu deixo o PHP só como casca e sistema.
 
 [![Web Wild](https://img.shields.io/badge/Web_Wild-webwild.com.br-ff9500?style=for-the-badge&labelColor=050505)](https://webwild.com.br)
 [![Ágile](https://img.shields.io/badge/Ágile-nexcrm.cloud-0a6bff?style=for-the-badge&labelColor=071228)](https://nexcrm.cloud)
 [![W3D](https://img.shields.io/badge/W3D_3.4_Swayable-testar-ffb300?style=for-the-badge&labelColor=050505)](https://webwild.com.br/w3d)
+[![MCP](https://img.shields.io/badge/MCP-mcp.webwild.com.br-ffb300?style=for-the-badge&labelColor=050505)](https://webwild.com.br/mcp)
 
-## A união: Web Wild + Ágile + W3D
+## O que eu construí
 
 | | O que é | Onde |
 |---|---|---|
-| **Web Wild** | Sites profissionais pra lojas que vendem no Instagram. Simples **R$300**, Site **R$700**, pronto em **2 dias**, metade no início e metade na entrega. | [webwild.com.br](https://webwild.com.br) |
-| **Ágile by Web Wild** | Agendamento + CRM pra lojas de veículos. **7 dias grátis, sem cartão**, depois **R$159/mês**, sem fidelidade. | [nexcrm.cloud](https://nexcrm.cloud) |
-| **W3D 3.4 Swayable** | A IA da Web Wild: conversa, entende o negócio e gera o prompt perfeito do site. | [webwild.com.br/w3d](https://webwild.com.br/w3d) |
+| **Web Wild** | Eu construo sites profissionais pra lojas e eu fiz o meu site inteiro em React. Assinatura **Comum R$ 59,90**, **Explorer R$ 189,90** e **Infinito R$ 599,00** por mês; criação de site eu faço individual, por orçamento. | [webwild.com.br](https://webwild.com.br) |
+| **Ágile by Web Wild** | Eu organizo agendamento e CRM pra lojas de veículos, dentro da assinatura da Web Wild. | [nexcrm.cloud](https://nexcrm.cloud) |
+| **W3D 3.4 Swayable** | Eu criei a IA da Web Wild para devs: eu converso, eu entendo o projeto e eu gero o prompt completo. | [webwild.com.br/w3d](https://webwild.com.br/w3d) |
+| **MCP da Web Wild** | Eu coloquei a Web Wild dentro da sua IA, com conexão em um minuto. | [webwild.com.br/mcp](https://webwild.com.br/mcp) |
 
 ## Identidade
 
-Preto quadriculado, lava amarelo, Inter delicada, logo W. Ágile no mesmo sistema, em azul. Simples é elegante, do jeito que eu gosto.
+Preto, fluido roxo e rosa, Montserrat Thin nos títulos, logo W. Ágile no mesmo sistema, em azul. Simples é elegante, do jeito que eu gosto.
 
-<sub>Engenharia de IA & Química · Caxias/MA · atende todo o Brasil</sub>
+<sub>Engenharia de IA & Química · Caxias/MA · eu atendo todo o Brasil</sub>
