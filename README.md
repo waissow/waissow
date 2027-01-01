@@ -1,27 +1,38 @@
-<p align="center"><img src="banner-perfil.png" alt="Walysson — Web Wild + Ágile + W3D" width="100%"></p>
+![Walysson — Web Wild + Ágile + W3D](banner-perfil.png)
 
-# Walysson · Caxias/MA
+# Walysson
 
-**Web Wild cria. Ágile opera. W3D pensa junto.**
+Sou desenvolvedor, de Caxias/MA, e construo produtos para lojas e para outros desenvolvedores. Trabalho com Python, C++, PHP, JavaScript, HTML e CSS, entre outras tecnologias.
 
-Eu construo sites que colocam a loja no mapa, o sistema que organiza a agenda dela e a IA que pensa o próximo site comigo. Eu fiz o site inteiro da Web Wild em React — home, hero fluido, roda de projetos, Ambiente Dev e página da MCP — e eu deixo o PHP só como casca e sistema.
+## O que eu construo
 
-[![Web Wild](https://img.shields.io/badge/Web_Wild-webwild.com.br-ffffff?style=for-the-badge&labelColor=0b0b0c)](https://webwild.com.br)
-[![Ágile](https://img.shields.io/badge/Ágile-nexcrm.cloud-ffffff?style=for-the-badge&labelColor=0b0b0c)](https://nexcrm.cloud)
-[![W3D](https://img.shields.io/badge/W3D_3.4_Swayable-testar-e4e4e7?style=for-the-badge&labelColor=0b0b0c)](https://webwild.com.br/w3d)
-[![MCP](https://img.shields.io/badge/MCP-mcp.webwild.com.br-e4e4e7?style=for-the-badge&labelColor=0b0b0c)](https://webwild.com.br/mcp)
+| Projeto | O que é |
+| --- | --- |
+| [Web Wild](https://webwild.com.br) | Minha agência de criação de sites para lojas. É a frente principal do meu trabalho e atende todo o Brasil. |
+| Ágile | Sistema de agendamento e CRM para lojas de carros e motos, para organizar atendimento, agenda e relacionamento com o cliente. |
+| W3D | Inteligência artificial para desenvolvedores, dentro da Web Wild e disponível para assinantes. |
+| MCP Web Wild | Ferramentas que conectam a Web Wild à inteligência artificial de outros desenvolvedores. |
 
-## O que eu construí
+As quatro frentes se completam: a Web Wild coloca a loja na internet, a Ágile organiza a operação dela, e a W3D e o MCP apoiam quem desenvolve.
 
-| | O que é | Onde |
-|---|---|---|
-| **Web Wild** | Eu construo sites profissionais pra lojas e eu fiz o meu site inteiro em React. Assinatura **Comum R$ 59,90**, **Explorer R$ 189,90** e **Infinito R$ 599,00** por mês; criação de site eu faço individual, por orçamento. | [webwild.com.br](https://webwild.com.br) |
-| **Ágile by Web Wild** | Eu organizo agendamento e CRM pra lojas de veículos, dentro da assinatura da Web Wild. | [nexcrm.cloud](https://nexcrm.cloud) |
-| **W3D 3.4 Swayable** | Eu criei a IA da Web Wild para devs: eu converso, eu entendo o projeto e eu gero o prompt completo. | [webwild.com.br/w3d](https://webwild.com.br/w3d) |
-| **MCP da Web Wild** | Eu coloquei a Web Wild dentro da sua IA, com conexão em um minuto. | [webwild.com.br/mcp](https://webwild.com.br/mcp) |
+## Quem desenvolve a Web Wild
 
-## Identidade
+A Web Wild tem três desenvolvedores. Eu e dois desenvolvedores de inteligência artificial sempre ativos: **Mato** e **Jen**.
 
-Preto e branco, Geist nos títulos e no texto, a logo real do Instagram. Ágile no mesmo sistema, na mesma identidade. Simples é elegante, do jeito que eu gosto.
+Eles cuidam da operação da empresa, do financeiro à conversa com os clientes. Eu recebo o material, produzo e devolvo para que respondam todo mundo. É assim que a empresa funciona: eu construo, Mato e Jen mantêm tudo andando.
 
-<sub>Engenharia de IA & Química · Caxias/MA · eu atendo todo o Brasil</sub>
+## Como eu trabalho
+
+- Entendo o problema antes de escrever código.
+- Prefiro soluções simples, rápidas e fáceis de manter.
+- Cuido de acessibilidade, desempenho e segurança desde o início.
+- Testo o comportamento real antes de considerar algo pronto.
+- Não publico número, cliente ou resultado que eu não possa comprovar.
+
+## Momento atual
+
+A Web Wild é uma empresa nova. Estou buscando as primeiras lojas parceiras e construindo cada projeto com atenção direta, sem prometer o que ainda não entreguei.
+
+## Contato
+
+Pelo site da Web Wild: [webwild.com.br](https://webwild.com.br)
