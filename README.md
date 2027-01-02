@@ -1,25 +1,40 @@
-![Walysson — Web Wild + Ágile + W3D](banner-perfil.png)
+![Walysson Lima — Eu construo. Você vende.](banner-perfil.png)
 
-# Walysson
+<p align="center"><sub><strong>WALYSSON · CAXIAS/MA</strong></sub></p>
 
-Sou desenvolvedor, de Caxias/MA, e construo produtos para lojas e para outros desenvolvedores. Trabalho com Python, C++, PHP, JavaScript, HTML e CSS, entre outras tecnologias.
+<h1 align="center">Construo para lojas. E para quem desenvolve.</h1>
+
+<p align="center">Sites, agendamento e ferramentas de IA. Direto de Caxias/MA, para todo o Brasil.</p>
+
+<p align="center">Programo em Python, C++, PHP, JavaScript, HTML e CSS.</p>
+
+---
 
 ## O que eu construo
 
-| Projeto | O que é |
-| --- | --- |
-| [Web Wild](https://webwild.com.br) | Minha agência de criação de sites para lojas. É a frente principal do meu trabalho e atende todo o Brasil. |
-| Ágile | Sistema de agendamento e CRM para lojas de carros e motos, para organizar atendimento, agenda e relacionamento com o cliente. |
-| W3D | Inteligência artificial para desenvolvedores, dentro da Web Wild e disponível para assinantes. |
-| MCP Web Wild | Ferramentas que conectam a Web Wild à inteligência artificial de outros desenvolvedores. |
+### [Web Wild](https://webwild.com.br)
 
-As quatro frentes se completam: a Web Wild coloca a loja na internet, a Ágile organiza a operação dela, e a W3D e o MCP apoiam quem desenvolve.
+Sua loja, encontrada. Minha agência de criação de sites para lojas, em todo o Brasil. Planos de R$ 59,90, R$ 189,90 e R$ 599,00. Criação por orçamento.
 
-## Quem desenvolve a Web Wild
+### [Ágile](https://github.com/waissow/agile)
 
-A Web Wild tem três desenvolvedores. Eu e dois desenvolvedores de inteligência artificial sempre ativos: **Mato** e **Jen**.
+Agenda em ordem, cliente acompanhado. Agendamento e CRM para lojas de carros e motos.
 
-Eles cuidam da operação da empresa, do financeiro à conversa com os clientes. Eu recebo o material, produzo e devolvo para que respondam todo mundo. É assim que a empresa funciona: eu construo, Mato e Jen mantêm tudo andando.
+### [W3D](https://github.com/waissow/w3d)
+
+Código com companhia. A IA que eu construí dentro da Web Wild, só para devs e liberada após assinar.
+
+### MCP Web Wild
+
+Ferramentas que conectam a Web Wild à inteligência artificial de outros desenvolvedores.
+
+### [APIs de problema real](https://github.com/waissow/apis-problema-real)
+
+Vinte APIs em Python. Cada uma resolve um problema real, sem enfeite. Meu portfólio de backend, aberto para leitura.
+
+## Três desenvolvedores.
+
+Eu, **Mato** e **Jen**. Mato e Jen são desenvolvedores de inteligência artificial sempre ativos: cuidam da operação, do financeiro à conversa com os clientes. Eu construo, eles mantêm tudo andando.
 
 ## Como eu trabalho
 
@@ -27,12 +42,11 @@ Eles cuidam da operação da empresa, do financeiro à conversa com os clientes.
 - Prefiro soluções simples, rápidas e fáceis de manter.
 - Cuido de acessibilidade, desempenho e segurança desde o início.
 - Testo o comportamento real antes de considerar algo pronto.
-- Não publico número, cliente ou resultado que eu não possa comprovar.
 
 ## Momento atual
 
-A Web Wild é uma empresa nova. Estou buscando as primeiras lojas parceiras e construindo cada projeto com atenção direta, sem prometer o que ainda não entreguei.
+A Web Wild é uma empresa nova. Estou buscando as primeiras lojas parceiras e construindo cada projeto com cuidado, um de cada vez.
 
 ## Contato
 
-Pelo site da Web Wild: [webwild.com.br](https://webwild.com.br)
+[webwild.com.br](https://webwild.com.br)
